@@ -10,8 +10,8 @@ minor release may break things; each breaking change is listed under
 
 ### Changed
 
-- The agent images pin Claude Code 2.1.330 (from 2.1.325), the Codex CLI
-  0.171.0 (from 0.169.0) and mise v2026.11.12 (from v2026.11.8).
+- The agent images pin Claude Code 2.1.332 (from 2.1.325), the Codex CLI
+  0.172.0 (from 0.169.0) and mise v2026.11.15 (from v2026.11.8).
 
 ## [0.1.0] - 2026-10-18
 
